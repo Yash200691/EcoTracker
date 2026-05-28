@@ -1,0 +1,26 @@
+[
+    {
+      "id": 1,
+      "title": "Buy local produce",
+      "points": 60,
+      "completed": false
+    },
+    {
+      "id": 2,
+      "title": "Plant a tree",
+      "points": 100,
+      "completed": false
+    },
+    {
+      "id": 3,
+      "title": "Compost kitchen waste",
+      "points": 80,
+      "completed": false
+    },
+    {
+      "id": 4,
+      "title": "Use a reusable bag",
+      "points": 30,
+      "completed": false
+    }
+  ]

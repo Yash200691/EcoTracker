@@ -1,0 +1,237 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f0fbf4;
+    background-image: url('https://via.placeholder.com/1920x1080/f0fbf4/f0fbf4?text=');
+    background-size: cover;
+    color: #2d4b3a;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .container {
+    max-width: 800px;
+    margin: auto;
+    padding: 30px;
+  }
+  
+  .header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  
+  .user-stats {
+    background-color: #e0f5e9;
+    padding: 10px 20px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-top: 15px;
+    font-weight: 600;
+  }
+  
+  #userPoints {
+    color: #27ae60;
+    font-size: 1.2em;
+  }
+  
+  h1 {
+    font-size: 2.5em;
+    margin-bottom: 5px;
+  }
+  
+  h2 {
+    display: flex;
+    align-items: center;
+    font-size: 1.8em;
+    margin-top: 30px;
+    margin-bottom: 20px;
+  }
+  
+  .button-container {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+  }
+  
+  button {
+    padding: 12px 20px;
+    background-color: #2ecc71;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  button:hover {
+    background-color: #27ae60;
+  }
+  
+  .task-list {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .task-item {
+    background: white;
+    margin-bottom: 15px;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: left;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e0f0e0;
+    position: relative;
+  }
+  
+  .task-header {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 8px;
+  }
+  
+  .task-icon {
+    font-size: 1.2em;
+    margin-right: 10px;
+    min-width: 24px;
+  }
+  
+  .task-title {
+    font-weight: 600;
+    color: #217346;
+    font-size: 1.1em;
+    margin: 0 0 8px 0;
+  }
+  
+  .task-description {
+    color: #666;
+    margin: 0 0 15px 0;
+    font-size: 0.95em;
+  }
+  
+  .task-completed {
+    background-color: #2ecc71;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    font-weight: 500;
+    font-size: 0.9em;
+  }
+  
+  .task-completed span {
+    margin-left: 5px;
+  }
+  
+  .task-points {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: #f2f9f5;
+    color: #27ae60;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.9em;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  }
+  
+  thead {
+    background-color: #f0fbf4;
+  }
+  
+  th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #e0f0e0;
+  }
+  
+  tbody tr:last-child td {
+    border-bottom: none;
+  }
+  
+  /* Highlight current user */
+  tr.current-user {
+    background-color: #e0f5e9;
+    font-weight: bold;
+  }
+  
+  /* Points notification */
+  .points-notification {
+    position: fixed;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%) translateY(-100px);
+    background-color: #27ae60;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    transition: transform 0.4s ease-out;
+  }
+  
+  .points-notification.show {
+    transform: translateX(-50%) translateY(0);
+  }
+  
+  #pointsEarned {
+    font-size: 1.2em;
+  }
+  
+  /* Badge styles */
+  .badge {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.85em;
+  }
+  
+  .badge-platinum {
+    background-color: #e5e4e2;
+    color: #555;
+  }
+  
+  .badge-gold {
+    background-color: #ffd700;
+    color: #5d4037;
+  }
+  
+  .badge-silver {
+    background-color: #c0c0c0;
+    color: #333;
+  }
+  
+  .badge-bronze {
+    background-color: #cd7f32;
+    color: white;
+  }
+  
+  .badge-starter {
+    background-color: #a5d6a7;
+    color: #1b5e20;
+  }
+  
+  /* Animation for completing tasks */
+  @keyframes taskComplete {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); background-color: #d4edda; }
+    100% { transform: scale(1); }
+  }
+  
+  .task-complete-animation {
+    animation: taskComplete 0.6s ease-in-out;
+  }
